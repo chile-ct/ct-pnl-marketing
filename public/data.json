@@ -1,7 +1,7 @@
 {
   "meta": {
-    "last_updated": "2026-12-25T17:00:51.623830+07:00",
-    "last_updated_display": "25 Dec 2026, 17:00 ICT",
+    "last_updated": "2026-12-26T16:33:47.537123+07:00",
+    "last_updated_display": "26 Dec 2026, 16:33 ICT",
     "source": "BigQuery + Google Sheets via GitHub Actions"
   },
   "months": [
